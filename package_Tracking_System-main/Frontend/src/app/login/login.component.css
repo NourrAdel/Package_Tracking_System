@@ -1,0 +1,74 @@
+body {
+  background: linear-gradient(135deg, #8EC5FC 0%, #E0C3FC 100%);
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-form {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.login-form:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #1a1a70; /* Darker shade of purple */
+  font-weight: 600;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 20px;
+  margin-left: -10px;
+}
+
+.form-group input {
+  width: 95%;
+  padding: 15px;
+  padding-left: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #f0f7ff; /* Light teal background */
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #8EC5FC; /* Light teal */
+  box-shadow: 0 0 8px rgba(142, 197, 252, 0.5);
+  outline: none;
+  background: #ffffff;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to right, #8EC5FC, #E0C3FC); /* Gradient from teal to purple */
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(to right, #E0C3FC, #8EC5FC); /* Reverse gradient on hover */
+  transform: translateY(-3px);
+}
+
+.submit-btn:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+  transform: none;
+}
